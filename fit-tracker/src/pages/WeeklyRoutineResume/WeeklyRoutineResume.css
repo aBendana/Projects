@@ -1,0 +1,219 @@
+.weekly-routine-resume {
+  --resume-panel: rgb(255 255 255 / 7%);
+  --resume-border: rgb(255 255 255 / 14%);
+  --resume-text: #f5f5f6;
+  --resume-muted: #d5d7db;
+  --resume-accent: #ff8a1f;
+  --resume-accent-soft: #ffb26f;
+
+  min-height: 0;
+  display: grid;
+  align-content: start;
+  gap: 1.5rem;
+  color: var(--resume-text);
+}
+
+.weekly-routine-resume__header,
+.weekly-routine-resume__profile,
+.weekly-routine-resume__summary,
+.weekly-routine-resume .recommendations,
+.weekly-routine-resume .incomplete-routines {
+  width: min(100%, 64rem);
+  margin: 0 auto;
+}
+
+.weekly-routine-resume__header {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.weekly-routine-resume__eyebrow {
+  margin: 0;
+  color: var(--resume-accent-soft);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.weekly-routine-resume h1,
+.weekly-routine-resume h2 {
+  margin-top: 0;
+}
+
+.weekly-routine-resume h1 {
+  margin-bottom: 0;
+  font-size: clamp(2.1rem, 6vw, 3.1rem);
+  line-height: 1.04;
+}
+
+.weekly-routine-resume__profile,
+.weekly-routine-resume__summary,
+.weekly-routine-resume .recommendations,
+.weekly-routine-resume .incomplete-routines {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--resume-border);
+  border-radius: 0.9rem;
+  background: var(--resume-panel);
+}
+
+.weekly-routine-resume h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.weekly-routine-resume dl {
+  margin: 0;
+}
+
+.weekly-routine-resume__profile dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.weekly-routine-resume__summary dl {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.weekly-routine-resume .recommendations {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.weekly-routine-resume .recommendations h2 {
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  margin-bottom: 0;
+}
+
+.weekly-routine-resume .recommendations__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weekly-routine-resume .recommendations__item {
+  padding: 1rem;
+  border-left: 3px solid var(--resume-accent);
+  border-radius: 0.35rem;
+  background: rgb(255 138 31 / 10%);
+  color: var(--resume-muted);
+  line-height: 1.6;
+}
+
+.weekly-routine-resume .incomplete-routines {
+  display: grid;
+  gap: 0.75rem;
+  border-left: 3px solid var(--resume-accent);
+}
+
+.weekly-routine-resume .incomplete-routines h2 {
+  margin-bottom: 0;
+  font-size: 1.35rem;
+}
+
+.weekly-routine-resume .incomplete-routines > p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.weekly-routine-resume .incomplete-routines__count {
+  color: var(--resume-accent-soft);
+  font-weight: 700;
+}
+
+.weekly-routine-resume .incomplete-routines__list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weekly-routine-resume .incomplete-routines__list li {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--resume-border);
+  border-left: 3px solid var(--resume-accent);
+  border-radius: 0.5rem;
+  line-height: 1.4;
+}
+
+.weekly-routine-resume .incomplete-routines__advice {
+  color: var(--resume-muted);
+}
+
+.weekly-routine-resume .incomplete-routines > p:only-child {
+  color: #a8dbbd;
+  font-weight: 600;
+}
+
+.weekly-routine-resume dt {
+  color: var(--resume-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.weekly-routine-resume__summary dt {
+  color: var(--resume-accent-soft);
+}
+
+.weekly-routine-resume dd {
+  margin: 0.35rem 0 0;
+  font-weight: 600;
+}
+
+.weekly-routine-resume__section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.weekly-routine-resume__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.weekly-routine-resume__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.45rem;
+  border: 1px solid var(--resume-accent);
+  border-radius: 0.9rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #ff8a1f 0%, #ff6a00 100%);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    filter 180ms ease;
+}
+
+.weekly-routine-resume__link:hover {
+  transform: translateY(-0.12rem);
+  filter: brightness(1.08);
+}
+
+.weekly-routine-resume__link:focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 0.25rem;
+}
+
+@media (max-width: 48rem) {
+  .weekly-routine-resume__profile dl {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 32rem) {
+  .weekly-routine-resume__profile dl {
+    grid-template-columns: 1fr;
+  }
+}

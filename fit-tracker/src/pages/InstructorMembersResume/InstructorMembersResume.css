@@ -1,0 +1,59 @@
+.instructor-members-resume {
+  --member-resume-panel: rgb(255 255 255 / 7%);
+  --member-resume-border: rgb(255 255 255 / 14%);
+  --member-resume-text: #f5f5f6;
+  --member-resume-muted: #d5d7db;
+  --member-resume-accent: #ff8a1f;
+  --member-resume-accent-soft: #ffb26f;
+
+  display: grid;
+  align-content: start;
+  gap: 1.5rem;
+  color: var(--member-resume-text);
+}
+
+.instructor-members-resume__header,
+.instructor-members-resume__empty,
+.instructor-members-resume__list {
+  width: min(100%, 76rem);
+  margin: 0 auto;
+}
+
+.instructor-members-resume__header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.instructor-members-resume__header h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.instructor-members-resume__header p {
+  margin: 0;
+  color: var(--member-resume-muted);
+}
+
+.instructor-members-resume__eyebrow {
+  color: var(--member-resume-accent-soft) !important;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.instructor-members-resume__empty {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--member-resume-border);
+  border-radius: 0.9rem;
+  background: var(--member-resume-panel);
+}
+
+.instructor-members-resume__empty a {
+  color: var(--member-resume-accent-soft);
+}
+
+.instructor-members-resume__list {
+  display: grid;
+  gap: 1.25rem;
+}
